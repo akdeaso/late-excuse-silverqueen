@@ -8,8 +8,8 @@ import os
 import sys
 
 ENTRY = (
-    "Sorry, I minded Mrs. Ito's stall 'for a minute' at 8:10 "
-    "and sold three melons before she returned."
+    "Sorry, I watched Mrs. Ito's stall 'for a minute' at 8:10 — "
+    "sold three melons and made change before she came back."
 )
 
 MAX_CHARS = 140

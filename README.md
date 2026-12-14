@@ -10,7 +10,7 @@ one line, the excuse you would actually send when running behind.
 
 ## The line
 
-> Sorry, I minded Mrs. Ito's stall 'for a minute' at 8:10 and sold three melons before she returned.
+> Sorry, I watched Mrs. Ito's stall 'for a minute' at 8:10 — sold three melons and made change before she came back.
 
 One small social trap: you cannot abandon the stall, so the minute
 becomes a shift. A named cause, an exact time, and the consequence
